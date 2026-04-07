@@ -24,7 +24,7 @@ function NotFound() {
 
 export default function App() {
   return (
-    <BrowserRouter>
+    <BrowserRouter basename="/PROTO_OMG">
       <div className="flex flex-col min-h-screen">
         <Header />
         <div className="flex-1">
