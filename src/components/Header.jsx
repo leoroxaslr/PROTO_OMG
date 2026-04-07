@@ -9,7 +9,6 @@ const navLinks = [
     to: '/about',
     children: [
       { label: 'Our History', to: '/about/history' },
-      { label: 'Leadership', to: '/about/leadership' },
       { label: 'Vision & Mission', to: '/about/vision' },
     ],
   },
