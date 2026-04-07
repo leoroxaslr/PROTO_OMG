@@ -1,13 +1,6 @@
 import { Link } from 'react-router-dom';
 import { ArrowRight } from 'lucide-react';
 
-const leadership = [
-  { name: 'Ptr. John D. Bueno', role: 'General Superintendent', image: 'https://images.unsplash.com/photo-1560250097-0b93528c311a?w=300&q=80' },
-  { name: 'Ptr. Maria Santos', role: 'Assistant Superintendent', image: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=300&q=80' },
-  { name: 'Ptr. Ramon Cruz', role: 'Secretary-General', image: 'https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=300&q=80' },
-  { name: 'Ptr. Elena Reyes', role: 'National Treasurer', image: 'https://images.unsplash.com/photo-1580489944761-15a19d654956?w=300&q=80' },
-];
-
 export default function About() {
   return (
     <main className="pt-16 lg:pt-20">
@@ -105,28 +98,6 @@ export default function About() {
         </div>
       </section>
 
-      {/* Leadership */}
-      <section className="py-20 bg-gray-50">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="text-center mb-14">
-            <p className="text-[#1a4548] font-semibold text-sm uppercase tracking-widest mb-3">Leadership</p>
-            <h2 className="text-3xl font-bold text-gray-900">National Executive Council</h2>
-          </div>
-          <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
-            {leadership.map((leader) => (
-              <div key={leader.name} className="bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-md transition-shadow text-center">
-                <div className="aspect-square overflow-hidden bg-gray-100">
-                  <img src={leader.image} alt={leader.name} className="w-full h-full object-cover" />
-                </div>
-                <div className="p-5">
-                  <h3 className="font-bold text-gray-900">{leader.name}</h3>
-                  <p className="text-[#1a4548] text-sm mt-1">{leader.role}</p>
-                </div>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
     </main>
   );
 }
